@@ -27,6 +27,6 @@ class CreateNewUser implements CreatesNewUsers
             'password' => $input['password'],
         ]);
 
-        dd($response->json());
+        dd($response);
     }
 }
